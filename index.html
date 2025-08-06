@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h2>TÍNH TIỀN ĐIỆN</h2>
+    <br>
+    <input type="text" id="hoTen" placeholder="Nhập họ tên">
+    <br>
+    <br>
+    <input type="text" id="soDien" placeholder="Nhập số KW ">
+    <br>
+    <br>
+    <button onclick="tinhTienDien()">Tính tiền điện</button>
+    <br>
+    <h2 id="ketQua"></h2>
+
+    <!-- ----------------------------------------------------------- -->
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <h2>TÍNH THUẾ THU NHẬP CÁ NHÂN</h2>
+    <br>
+    <input type="text" id="hoTen2" placeholder="Nhập họ tên">
+    <br>
+    <br>
+    <input type="text" id="tongThuNhap" placeholder="Tổng thu nhập năm">
+    <br>
+    <br>
+    <input type="text" id="soNguoiPhuThuoc" placeholder="Số người phụ thuộc">
+    <br>
+    <br>
+    <button onclick="tinhThue()"> Tính Thuế</button>
+    <h2 id="ketQua2"></h2>
+    <!-- -------------------------------------------------------------- -->
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <h2>QUẢN LÝ TUYỂN SINH</h2>
+    <br>
+    <br>
+    <input type="text" id="diemChuan" placeholder="Điểm chuẩn">
+    <select id="khuVuc">
+        <option value="" selected disabled>Chọn khu vực</option>
+        <option value="A">A</option>
+        <option value="B">B</option>
+        <option value="C">C</option>
+        <option value="khong">Không thuộc khu vực được cộng điểm</option>
+    </select>
+
+    <select id="doiTuong">
+        <option value="" selected disabled>Chọn đối tượng</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="khong">Không thuộc đối tượng được cộng điểm</option>
+    </select>
+    <br>
+    <br>
+    <input type="text" id="mon1" placeholder="điểm môn thứ nhất">
+    <input type="text" id="mon2" placeholder="điểm môn thứ hai">
+    <input type="text" id="mon3" placeholder="điểm môn thứ ba">
+    <br>
+    <br>
+    <button onclick="tinhDiem()">Kết quả</button>
+    <h2 id="ketQua3"></h2>
+    <!-- ------------------------------------------------------------------ -->
+    <br>
+    <br>
+    <br>
+    <h2>TÍNH TIỀN CÁP</h2>
+    <br>
+    
+  <select id="loaiKhachHang" onchange="xuLyOnChange()">
+    <option value=""selected disabled>-- Chọn loại --</option>
+    <option value="nhaDan">Nhà Dân</option>
+    <option value="doanhNghiep">Doanh nghiệp</option>
+  </select>
+
+  <input type="text" id="maKhach" placeholder="Mã khách hàng">
+
+  <input type="text" id="soKenh" placeholder="Số kênh cao cấp">
+   <br>
+   <br>
+  <div id="soKetNoiContainer" style="display: none;">
+    <input type="number" id="soKetNoi" placeholder="số kết nối" >
+  </div>
+  <br>
+  <button onclick="tinhTienCap()">Tính Tiền Cáp</button>
+  <h2 id="ketQua4"></h2>
+
+
+
+
+
+
+
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
